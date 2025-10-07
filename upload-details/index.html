@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skilledr | Upload Details</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    
+    <div>
+        <form class="info-form">
+
+            <h1 id="header-text"><em>Please fill in your information.</em></h1>
+            
+            <section class="hero">
+                <label for="pfp-input" class="drop-area" id="pfp-drop-area">
+                    <span class="pfp-text">
+                        <h3>Profile Picture.</h3>
+                        <p>Upload Your Preferred Profile Picture.</p>
+                    </span>
+                    <input type="file" accept="image/*" class="input-file" hidden id="pfp-input"> 
+                    <div class="img-view" id="pfp-img-view">
+                        <img src="./icons/cloud-up-svgrepo-com.svg" alt="Upload Icon">
+                        <p>Drag and drop or click here<br>to upload image</p>
+                    </div>
+                </label>
+            </section>
+
+            <section class="second-section">
+                <div class="text-block">
+
+                    <div class="second-section-heading">
+                        <h3 class="all-h3">Full Name:</h3>
+                        <input type="name" placeholder="Enter Your Full Name" id="first-input">
+                    </div>
+
+                    <div class="second-section-heading">
+                        <h3 class="all-h3">Email Address:</h3>
+                        <input type="email" placeholder="Enter Your Email Address" id="second-input">
+                    </div>
+
+                    <div class="second-section-heading">
+                        <h3 class="all-h3">Phone Number:</h3>
+                        <input type="number" placeholder="Enter Your Phone Number" id="third-input">
+                    </div>
+
+                    <div class="second-section-heading">
+                        <h3 class="all-h3">Date of Birth:</h3>
+                        <input type="date" placeholder="Enter Your D-O-B" id="last-input">
+                    </div>
+                </div>
+            </section>
+
+            <section class="third-section">
+
+                <div>
+                    <p class="special-part"><em>This part is to be filled by Skilledr Students Only.</em></p>
+
+                    <div class="third-section-heading">
+                        <h3 class="all-h3">Skilledr Students' ID:</h3>
+                        <input type="text" placeholder="Enter Your ID" id="id-input">
+                    </div>
+
+                    <div class="third-section-heading">
+                        <h3 class="all-h3">Program Enrolled:</h3>
+                        <select name="Program Enrolled" class="dropdown-box" id="program-select">
+                            <option value="" disabled selected hidden>Select</option>
+                            <option value="Frontend_Development">Frontend Development</option>
+                            <option value="Backend_Development">Backend Development</option>
+                            <option value="UI_UX">UI/UX</option>
+                            <option value="Web3_Blockchain">Web3 & Blockchain</option>
+                            <option value="Data_Analysis">Data Analysis</option>
+                            <option value="Graphics_Design">Graphics Design</option>
+                        </select>
+                    </div>
+
+                    <div class="third-section-heading">
+                        <h3 class="all-h3">Enrollment Date:</h3>
+                        <input type="date" placeholder="Enter Your Enrollment Date" id="date-input">
+                    </div>
+
+                    <div id="student-skills">
+                        <h3 class="all-h3">Do you have any prior skills or tech stack before your<br> enrollment at Skilledr?</h3>
+                        <span class="skills-input">
+                                <input name="prior-skills" type="radio" value="yes" class="y-n"> Yes <br>
+                                <input name="prior-skills" type="radio" value="no" class="y-n"> No <br>
+                        </span> 
+                    </div>
+
+                    <div id="student-portfolio">
+                        <h3 class="all-h3">If you selected 'Yes' above, paste the link to your<br> portfolio/github in the textbox below</h3>
+                        <textarea name="links" cols="50" rows="5" class="link-box"></textarea>
+                        <h3 id="input-certifications" class="all-h3">If you have certifications, upload them below</h3>
+                        
+                        <label for="student-cert-input" class="drop-area multi-file-drop-area">
+                            <input type="file" accept="image/*, application/pdf" class="input-file" hidden multiple id="student-cert-input"> 
+                            <div class="img-view multi-file-view" id="student-cert-img-view">
+                                <img src="./icons/cloud-up-svgrepo-com.svg" alt="Upload Icon">
+                                <p id="student-cert-p">Drag and drop or click here<br>to upload multiple images or PDFs</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="fourth-section">
+
+                <div>
+                    <p id="fourth-section-header"><em>This part is to be filled by Skilledr Staff Only.</em></p>
+
+                    <div class="fourth-section-heading">
+                        <h3 class="all-h3">Skilledr Staff ID:</h3>
+                        <input type="text" placeholder="Enter Your ID" id="staff-id-input">
+                    </div>
+
+                    <div class="fourth-section-heading">
+                        <h3 class="all-h3">Role:</h3>
+                        <select name="role" class="dropdown-box" id="staff-role">
+                            <option value="" disabled selected hidden>Select</option>
+                            <option value="program_lead">Program Lead</option>
+                            <option value="program_tutor">Program Tutor</option>
+                            <option value="secretary">Secretary</option>
+                            <option value="hr_manager">HR Manager</option>
+                            <option value="hr_assistant">HR Assistant</option>
+                            <option value="director">Director</option>
+                        </select>
+                    </div>
+
+                    <div class="fourth-section-heading">
+                        <h3 class="all-h3">Program Handling:</h3>
+                        <select name="Program Handling" class="dropdown-box" id="program-handling">
+                            <option value="" disabled selected hidden>Select</option>
+                            <option value="Frontend_Development">Frontend Development</option>
+                            <option value="Backend_Development">Backend Development</option>
+                            <option value="UI_UX">UI/UX</option>
+                            <option value="Web3_Blockchain">Web3 & Blockchain</option>
+                            <option value="Data_Analysis">Data Analysis</option>
+                            <option value="Graphics_Design">Graphics Design</option>
+                        </select>
+                    </div>
+
+                    <div class="fourth-section-heading">
+                        <h3 class="all-h3">Date of Employment:</h3>
+                        <input type="date" placeholder="Enter Your Employment Date" id="d-o-e">
+                    </div>
+
+                    <div>
+                        <h3 id="tech-stack-h3" class="all-h3">Enter Your Tech Stack Details In the Textbox Below</h3>
+                        <textarea name="links" cols="50" rows="5" id="staff-link-box"></textarea>
+                    </div>
+
+                    <div id="staff-certifications">
+                        <label for="staff-cert-input" class="drop-area multi-file-drop-area">
+                            <div id="certification-header">
+                                <h3 class="all-h3">Certifications</h3>
+                                <p class="all-h3">Upload Your Certifications...</p>
+                            </div>
+                            <input type="file" accept="image/*, application/pdf" class="input-file" hidden multiple id="staff-cert-input"> 
+                            <div class="img-view multi-file-view" id="staff-cert-img-view">
+                                <img src="./icons/cloud-up-svgrepo-com.svg" alt="Upload Icon">
+                                <p>Drag and drop or click here<br>to upload images or PDFs</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div>
+                        <h3 class="all-h3">Paste the link to your portfolio/github in the textbox below</h3>
+                        <textarea name="links" cols="50" rows="5" class="link-box"></textarea>
+                    </div>
+
+                </div>
+            </section>
+            
+            <button id="submit-button">Submit</button>
+        </form>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('./Images/Skilledr\ Logo_20250526_232115_0000.png');
+    font-family: sans-serif;
+    background-size: cover;
+    background-position: top;
+}
+
+.hero {
+    padding: 10px;
+    background-color: white;
+    border: 5px dashed #0a84ff;
+    border-radius: 15px;
+    position: absolute;
+    top: 60%;
+    left: 25%;
+    width: 1000px;
+}
+
+.main-text {
+    text-align: center;
+}
+
+#welcome {
+    color: #0a84ff;
+    font-size: 150px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.button-style {
+    padding: 10px;
+    padding-inline: 20px;
+    border-radius: 10px;
+    background-color: #0a84ff;
+    color: white;
+    cursor: pointer;
+    width: 150px;
+    height: 50px;
+}
+
+.button-style:hover {
+    color: #0a84ff;
+    background-color: white;
+}
+
+.button-style:focus {
+    background-color: #c0dafe;
+    color: #0a84ff;
+}
